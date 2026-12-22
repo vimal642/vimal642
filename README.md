@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0A66C2&height=180&section=header&text=Vimal%20Raj%20M&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=Web%20Development%20%7C%20Frontend%20%7C%20AI%20%26%20Data%20Exploration&descAlignY=58&descSize=17" width="100%" alt="Vimal Raj M" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:1E3A8A,100:0A66C2&height=180&section=header&text=Vimal%20Raj%20M&fontSize=44&fontColor=FFFFFF&fontAlignY=38&desc=B.Tech%20AI%20%26%20DS%20%7C%20Web%20Developer%20%26%20Applied%20AI%20Builder&descAlignY=58&descSize=17" width="100%" alt="Vimal Raj M" />
 
 <br />
 
@@ -29,12 +29,12 @@
 
 ### About Me
 
-I'm **Vimal Raj M**, focused on building clean, responsive web experiences and exploring practical applications of **Artificial Intelligence** and **data-driven problem solving**.
+I'm **Vimal Raj M**, a **B.Tech Artificial Intelligence & Data Science** student at **Mahendra College of Engineering** (Salem, Tamil Nadu, India), passionate about building clean, responsive web experiences and practical, explainable AI tools.
 
 - Designing fast, mobile-friendly frontend interfaces with modern **HTML5, CSS3, and JavaScript**
-- Building privacy-first, explainable AI tools — including **[DarkPattern-AI](https://github.com/vimal642/DarkPattern-AI)**, a client-side NLP & DOM auditor for deceptive UX copy
+- Building privacy-first, explainable AI tools — including **[DarkPattern-AI](https://github.com/vimal642/DarkPattern-AI)**, a client-side NLP & DOM auditor for deceptive UX copy (`95.2%` held-out accuracy · passing CI)
 - Deploying live web projects with **GitHub Pages** and **Vercel**
-- Currently exploring an AI-driven project focused on **traffic accident analysis & road safety prediction**
+- Currently developing an AI-driven project focused on **traffic accident analysis & road safety prediction**
 
 ---
 
