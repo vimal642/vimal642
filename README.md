@@ -14,10 +14,10 @@
 <a href="https://3-d-webinar-one-beige.vercel.app">
   <img src="https://img.shields.io/badge/Web%20Demo-Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
 </a>
-<!-- Optional: uncomment and add your real links anytime!
-<a href="https://linkedin.com/in/YOUR-HANDLE">
+<a href="https://www.linkedin.com/in/vimal-raj-muniyappan-m-3a59202a4">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
 </a>
+<!-- Optional: uncomment and add your email anytime!
 <a href="mailto:YOUR-EMAIL">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
 </a>
